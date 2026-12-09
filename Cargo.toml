@@ -44,7 +44,7 @@ libc = "0.2"
 # `OBJECT_ATTRIBUTES`, which a resolve's walk opens each component through,
 # relative to the handle on the one before.
 [target.'cfg(windows)'.dependencies]
-windows-sys = { version = "0.61", features = [
+windows-sys = { version = "0.101", features = [
   "Wdk_Foundation",
   "Wdk_Storage_FileSystem",
   "Win32_Devices_DeviceAndDriverInstallation",
@@ -82,7 +82,7 @@ linux-raw-sys = { version = "0.12", features = ["btrfs", "ioctl"] }
 # process would, and wait on a pipe; `Win32_System_Pipes` lets a law serve the
 # named pipe a link must not reach.
 [target.'cfg(windows)'.dev-dependencies]
-windows-sys = { version = "0.61", features = [
+windows-sys = { version = "0.101", features = [
   "Wdk_System_SystemServices",
   "Win32_Security",
   "Win32_System_Pipes",
